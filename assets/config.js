@@ -1,0 +1,21 @@
+window.SITE={
+ "name": "Younky",
+ "builtName": "Younky",
+ "tagline": "Stylish UV400 Sunglasses Combo Packs for Men & Women",
+ "domain": "",
+ "phone": "8510813357",
+ "whatsapp": "918510813357",
+ "email": "",
+ "address": "",
+ "legalName": "",
+ "gstin": "",
+ "gstRate": "",
+ "paymentLink": "https://razorpay.me/@younky",
+ "shippingFee": "0",
+ "freeAbove": "0",
+ "dispatchDays": "1-2 working days",
+ "deliveryDays": "4-8 working days",
+ "returnDays": "7",
+ "invoicePrefix": "YNK-",
+ "logo": ""
+};

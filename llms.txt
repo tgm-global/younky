@@ -1,0 +1,38 @@
+# Younky
+
+> Online store in India selling UV400 sunglasses for men and women, mostly combo packs of 2, 3 and 4.
+
+Orders: pay through the Razorpay link at checkout and confirm on WhatsApp +918510813357. Phone: 8510813357.
+
+## Shop
+- [All sunglasses](https://www.yourdomain.com/shop.html)
+- [Aviator Sunglasses](https://www.yourdomain.com/c/aviator-sunglasses.html)
+- [Rectangular Sunglasses](https://www.yourdomain.com/c/rectangular-sunglasses.html)
+- [Round Sunglasses](https://www.yourdomain.com/c/round-sunglasses.html)
+- [Square Sunglasses](https://www.yourdomain.com/c/square-sunglasses.html)
+- [Cat Eye Sunglasses](https://www.yourdomain.com/c/cat-eye-sunglasses.html)
+- [Hexagonal Sunglasses](https://www.yourdomain.com/c/hexagonal-sunglasses.html)
+- [Butterfly Sunglasses](https://www.yourdomain.com/c/butterfly-sunglasses.html)
+- [Retro Sunglasses](https://www.yourdomain.com/c/retro-sunglasses.html)
+- [Oval Sunglasses](https://www.yourdomain.com/c/oval-sunglasses.html)
+- [Candy Sunglasses](https://www.yourdomain.com/c/candy-sunglasses.html)
+- [Black Sunglasses](https://www.yourdomain.com/c/black-sunglasses.html)
+- [Blue Sunglasses](https://www.yourdomain.com/c/blue-sunglasses.html)
+- [Brown Sunglasses](https://www.yourdomain.com/c/brown-sunglasses.html)
+- [Green Sunglasses](https://www.yourdomain.com/c/green-sunglasses.html)
+- [Clear Sunglasses](https://www.yourdomain.com/c/clear-sunglasses.html)
+- [White Sunglasses](https://www.yourdomain.com/c/white-sunglasses.html)
+- [Silver Sunglasses](https://www.yourdomain.com/c/silver-sunglasses.html)
+- [Sunglasses Combo Pack of 2](https://www.yourdomain.com/c/pack-of-2-sunglasses.html)
+- [Sunglasses Combo Pack of 3](https://www.yourdomain.com/c/pack-of-3-sunglasses.html)
+- [Sunglasses Combo Pack of 4](https://www.yourdomain.com/c/pack-of-4-sunglasses.html)
+- [Sunglasses for Women](https://www.yourdomain.com/c/sunglasses-for-women.html)
+- [Unisex Sunglasses for Men & Women](https://www.yourdomain.com/c/sunglasses-for-men-and-women.html)
+
+## Policies
+- [Shipping](https://www.yourdomain.com/shipping.html)
+- [Returns and refunds](https://www.yourdomain.com/returns.html)
+- [Privacy](https://www.yourdomain.com/privacy.html)
+- [Terms](https://www.yourdomain.com/terms.html)
+- [FAQ](https://www.yourdomain.com/faq.html)
+- [Contact](https://www.yourdomain.com/contact.html)
